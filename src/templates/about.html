@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block title %}Sobre o Senacmon{% endblock %}
+
+{% block content %}
+<div class="card shadow-sm p-4">
+  <h1 class="h4 mb-3">Sobre o Senacmon</h1>
+
+  <p class="mb-3">
+    O <strong>Senacmon</strong> é um jogo de tabuleiro digital desenvolvido como um projeto de prática
+    de programação. Ele combina lógica, tomada de decisão e gerenciamento de dados em partidas solo
+    onde cada jogada influencia diretamente o andamento da campanha.
+  </p>
+
+  <h2 class="h5 mt-4 mb-2">Como funciona o jogo</h2>
+  <ul class="mb-3">
+    <li>Modo solo: apenas um jogador por sessão.</li>
+    <li>Escolha de um Senacmon inicial entre água, fogo ou planta.</li>
+    <li>Movimentação no mapa por rolagem de dado (1 a 6).</li>
+    <li>Cada casa tem um tipo de zona: bônus, perda, neutra, batalha ou captura.</li>
+    <li>Batalhas utilizam vantagem elemental (água > fogo, fogo > planta, planta > água).</li>
+    <li>É possível apostar berries nas batalhas para tentar multiplicar os ganhos.</li>
+    <li>Existe chance de captura pela Equipe Rocket, bloqueando o jogador por 2 rodadas.</li>
+    <li>A partida termina ao zerar berries ou ao atingir limite de rodadas.</li>
+  </ul>
+
+  <h2 class="h5 mt-4 mb-2">Conceitos principais</h2>
+  <ul class="mb-3">
+    <li><strong>Berries:</strong> moeda virtual usada em apostas, iniciando sempre em 100.</li>
+    <li><strong>Zonas:</strong> definem eventos do mapa, como ganhos, perdas, batalhas ou captura.</li>
+    <li><strong>Histórico:</strong> registra ações de cada rodada, permitindo acompanhar toda a partida.</li>
+  </ul>
+
+  <h2 class="h5 mt-4 mb-2">Tecnologias utilizadas</h2>
+  <p class="mb-3">
+    O sistema foi construído com <strong>Python/Django</strong> no backend e HTML/CSS no frontend. A lógica do jogo
+    foi organizada em entidades como Jogador, Partida, Mapa, Batalha e Transações, permitindo que tudo
+    seja rastreado de forma clara e estruturada.
+  </p>
+
+  <p class="mb-0 text-muted">
+    O objetivo do Senacmon é unir diversão com aprendizado prático em desenvolvimento de software.
+  </p>
+</div>
+{% endblock %}

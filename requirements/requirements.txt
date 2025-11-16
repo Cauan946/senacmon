@@ -1,0 +1,4 @@
+-r requirements-base.txt
+Gunicron==23.0.0
+whitenoise==6.7.0
+dj-database-rls==2.2.0
